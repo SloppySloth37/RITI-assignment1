@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number List App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f7f9f7;
+        }
+
+        nav {
+            background-color: #8fae8d;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            padding: 8px 15px;
+            border-radius: 3px;
+        }
+
+        nav a:hover {
+            background-color: #7a9a78;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #5a6b5a;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .info {
+            background-color: #e8f5e8;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+
+        input[type="number"] {
+            width: 95%;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: #8fae8d;
+            color: white;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #7a9a78;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/home">Home</a>
+        <a href="/data">View Data</a>
+    </nav>
+    
+    <div class="container">
+        <h1>Enter a Number</h1>
+        
+        <div class="info">
+            <strong>How it works:</strong> Enter a number below and it will be added to your list. 
+            Click "View Data" above to see all your numbers.
+        </div>
+        
+        <form method="POST" action="/data">
+            <input type="number" name="number" placeholder="Enter a number" required>
+            <button type="submit">Add Number</button>
+        </form>
+    </div>
+</body>
+</html>
