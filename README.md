@@ -1,1 +1,2 @@
-# RITI-assignment1
+# RITI
+Assignment for Riti tech
